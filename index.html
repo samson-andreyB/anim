@@ -2,51 +2,111 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Персонажи — Новогодний корпоратив</title>
-    <style>:root{--ink:#23324a;--muted:#5d6d87;--red:#e5413b;--line:#d3deec;--tile:#e3f1fc;--card:#fff;--shadow:0 3px 0 #23324a21;--base:#3a7bd5;--emotion:#f08bb4;--meme:#2bb6a8;--classic:#f28c28}*{box-sizing:border-box}html,body{height:100%;margin:0}body{color:var(--ink);background:linear-gradient(#89d0fd,#d1eafd) fixed;font-family:Rubik,Segoe UI,system-ui,-apple-system,BlinkMacSystemFont,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}button{font:inherit;color:inherit;cursor:pointer;background:0 0;border:0}button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}.app{grid-template-columns:228px minmax(0,1fr) 372px;height:100vh;min-height:560px;display:grid}.left{flex-direction:column;gap:14px;min-height:0;padding:20px 8px 20px 20px;display:flex}.tag{background:var(--card);box-shadow:var(--shadow);border-radius:16px}.brand{border-left:10px solid var(--red);padding:12px 14px 12px 12px;line-height:1.25}.brand b{font-size:20px;display:block}.brand span{color:var(--muted);font-size:13px}#people{scrollbar-width:thin;grid-template-columns:1fr 1fr;align-content:start;gap:10px;min-height:0;padding:4px 6px 8px 4px;display:grid;overflow-y:auto}.card{aspect-ratio:1;border:4px solid var(--card);background:var(--tile);box-shadow:var(--shadow);border-radius:18px;padding:0;transition:transform .12s;position:relative;overflow:hidden}.card img{width:100%;height:100%;display:block}.card b{background:var(--ink);color:#fff;text-align:center;border-radius:8px;min-width:24px;padding:2px 0;font-size:12px;position:absolute;top:6px;left:6px}.card:hover{transform:translateY(-2px)}.card.on{border-color:var(--red);transform:scale(1.04)}.card.on b{background:var(--red)}.stage{min-width:0;min-height:0;position:relative}#stage{touch-action:none;width:100%;height:100%;display:block;position:absolute;top:0;bottom:0;left:0;right:0}.caption{border-left:10px solid var(--stripe,var(--base));text-align:left;pointer-events:none;max-width:min(520px,100% - 24px);padding:10px 16px 10px 12px;line-height:1.3;position:absolute;top:20px;left:50%;transform:translate(-50%)}.caption b{font-size:18px;display:block}.caption span{color:var(--muted);font-size:13px}.dock{white-space:nowrap;align-items:center;gap:10px;display:flex;position:absolute;bottom:20px;left:50%;transform:translate(-50%)}.round{background:var(--card);width:44px;height:44px;box-shadow:var(--shadow);border-radius:50%}.round i{border:solid var(--ink);border-width:0 4px 4px 0;border-radius:2px;width:11px;height:11px;margin-left:-4px;display:inline-block;transform:rotate(-45deg)}.round.back i{margin-left:4px;transform:rotate(135deg)}.who{text-align:center;min-width:150px;padding:11px 16px;font-weight:700}.switch input{opacity:0;position:absolute}.switch span{background:var(--card);box-shadow:var(--shadow);cursor:pointer;border-radius:16px;padding:11px 14px;font-size:14px;font-weight:700;display:inline-block}.switch input:checked+span{background:var(--ink);color:#fff}.switch input:disabled+span{opacity:.45;cursor:default}#concept{margin:0;padding:8px 8px 10px}#concept img{border-radius:10px;width:100%;display:block}#concept figcaption{color:var(--muted);text-align:center;margin-top:8px;font-size:13px}.right{flex-direction:column;gap:14px;min-height:0;padding:20px 20px 20px 8px;display:flex}#concept{flex:none}#concept[hidden]{display:none}.panel{border-radius:22px;flex-direction:column;min-height:0;padding:14px;display:flex}.tabs{background:#eaf2fa;border-radius:14px;grid-template-columns:repeat(4,auto);gap:4px;padding:4px;display:grid}.tabs button{color:var(--muted);white-space:nowrap;border-radius:11px;padding:8px 4px;font-size:13px;font-weight:700}.tabs button.on{background:var(--card);color:var(--ink);box-shadow:0 2px 0 var(--line), inset 0 -4px 0 var(--stripe)}.clips{scrollbar-width:thin;grid-template-columns:1fr 1fr;align-content:start;gap:8px;min-height:0;margin-top:14px;padding:2px 2px 4px;display:grid;overflow-y:auto}.clips button{border-left:8px solid var(--stripe);text-align:left;background:#f3f7fc;border-radius:12px;padding:10px 10px 10px 12px;font-size:14px;font-weight:700;line-height:1.2}.clips button:hover{background:#e7eff9}.clips button.on{background:var(--ink);color:#fff}.keys{color:var(--muted);margin:14px 2px 0;font-size:12px}[data-group=base]{--stripe:var(--base)}[data-group=emotion]{--stripe:var(--emotion)}[data-group=meme]{--stripe:var(--meme)}[data-group=classic]{--stripe:var(--classic)}body.shot .left,body.shot .right,body.shot .caption,body.shot .dock,body.shot #concept{display:none}body.shot #stage{width:100vw;height:100vh;position:fixed}@media (max-width:1000px){.app{height:auto;display:block}.left{padding:16px 16px 4px}#people{grid-template-columns:none;grid-auto-columns:68px;grid-auto-flow:column;padding-bottom:10px;overflow:auto hidden}.stage{height:66vh;min-height:460px}.dock{flex-wrap:wrap;justify-content:center;width:calc(100% - 24px);bottom:12px}.right{padding:12px 16px 24px}.panel{max-height:none}.clips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));overflow:visible}.keys{display:none}}</style>
-    <script type="module" crossorigin src="./assets/people-D4QOY-Kr.js"></script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='13' y='2' width='6' height='5' rx='1' fill='%23ffc43d'/%3E%3Crect x='10' y='8' width='12' height='6' rx='1.5' fill='%231f8a5b'/%3E%3Crect x='7' y='14' width='18' height='7' rx='1.5' fill='%23176b48'/%3E%3Crect x='4' y='21' width='24' height='6' rx='1.5' fill='%231f8a5b'/%3E%3Crect x='13' y='27' width='6' height='4' rx='1' fill='%23c98b5a'/%3E%3C/svg%3E"
+    />
+    <style>:root{--ink:#23324a;--muted:#4f5f7a;--red:#d5352f;--toy-red:#e5413b;--snow:#f4f8fc;--tile:#e3f1fc;--card:#fff;--twine:#b98a5e;--sky-top:#6ec3f0;--sky-bottom:#d6f0fb;--lift:0 10px 24px -12px #1c4a8c80, 0 2px 5px #1c4a8c1f;--lift-low:0 6px 14px -8px #1c4a8c80, 0 1px 3px #1c4a8c1f;--ease-out:cubic-bezier(.16, 1, .3, 1);--base:#68a4f0;--base-tint:#e6effb;--emotion:#f08bb4;--emotion-tint:#fdebf3;--meme:#2bb6a8;--meme-tint:#e2f5f3;--classic:#f28c28;--classic-tint:#fdeedf}*{box-sizing:border-box}html,body{margin:0}body{min-height:100vh;color:var(--ink);background:var(--sky-bottom);-webkit-tap-highlight-color:transparent;font-family:Rubik,Segoe UI,system-ui,-apple-system,BlinkMacSystemFont,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}body:before{content:"";z-index:-1;background:linear-gradient(var(--sky-top), var(--sky-bottom));position:fixed;top:0;bottom:0;left:0;right:0}::selection{color:var(--ink);background:#bfe6f7}button,summary{font:inherit;color:inherit;cursor:pointer}button{background:0 0;border:0;padding:0}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}.switch input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}.cubes{flex:none;display:block}.cubes rect{rx:1.3px}.sr-only{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}[data-group=base]{--g:var(--base);--g-tint:var(--base-tint)}[data-group=emotion]{--g:var(--emotion);--g-tint:var(--emotion-tint)}[data-group=meme]{--g:var(--meme);--g-tint:var(--meme-tint)}[data-group=classic]{--g:var(--classic);--g-tint:var(--classic-tint)}.stage{position:fixed;top:0;bottom:0;left:0;right:0}#stage{touch-action:none;cursor:grab;width:100%;height:100%;display:block;position:absolute;top:0;bottom:0;left:0;right:0}#stage:active{cursor:grabbing}.label{background:var(--card);box-shadow:var(--lift);border-radius:16px;overflow:hidden}.label-head{background:var(--red);color:#fff;text-wrap:balance;margin:0;padding:10px 18px 9px;font-weight:700;line-height:1.15;transition:background-color .25s}.label-body{color:var(--muted);text-wrap:pretty;margin:0;padding:9px 18px 12px;font-size:14px;line-height:1.4}.title{width:212px;position:absolute;top:22px;left:24px}.title .label-head{letter-spacing:-.01em;font-size:26px}.hang{pointer-events:none;width:min(360px,50vw - 224px);min-width:220px;position:fixed;top:0;left:min(50% + 200px,100% - 244px)}.hang .swing{transform-origin:50% 0}.cord{background:var(--twine);width:2px;height:30px;margin:0 auto;display:block}.hang .label{position:relative}.hang .label:before{content:"";background:var(--sky-top);border-radius:50%;width:10px;height:10px;margin-left:-5px;position:absolute;top:7px;left:50%;box-shadow:inset 0 2px 2px #14326459}.hang .label-head{background:var(--g);color:var(--ink);text-align:center;padding-top:22px;font-size:22px}.hang .label-body{text-align:center}.turn{background:var(--card);width:56px;height:56px;color:var(--ink);box-shadow:var(--lift);transition:transform .16s var(--ease-out), box-shadow .16s;border-radius:50%;place-items:center;margin-top:-28px;display:grid;position:fixed;top:58%}.turn .cubes{width:22px;height:22px}.turn.prev{left:calc(50% - 330px)}.turn.next{right:calc(50% - 330px)}.turn:hover{box-shadow:0 14px 28px -12px #1c4a8c99,0 2px 5px #1c4a8c24}.turn:active{transform:scale(.94)}.rail{justify-items:center;gap:10px;width:min(1080px,100vw - 32px);display:grid;position:fixed;bottom:18px;left:50%;transform:translate(-50%)}#people{scrollbar-width:thin;scrollbar-color:#8fb4e3 transparent;justify-content:center;gap:8px;max-width:100%;padding:6px 6px 4px;display:flex;overflow-x:auto}.face{border:3px solid var(--card);background:var(--tile);width:60px;height:60px;box-shadow:var(--lift-low);transition:transform .18s var(--ease-out), outline-color .18s;outline-offset:1px;border-radius:15px;outline:3px solid #0000;flex:none;position:relative}.face img{border-radius:12px;width:100%;height:100%;display:block}.face b{border:2px solid var(--card);background:var(--ink);color:#fff;text-align:center;font-variant-numeric:tabular-nums;border-radius:11px;min-width:22px;height:22px;padding:0 5px;font-size:11px;line-height:18px;position:absolute;bottom:-6px;right:-6px}.face:hover{transform:translateY(-3px)}.face[aria-pressed=true]{outline-color:var(--red);transform:translateY(-5px)}.face[aria-pressed=true] b{background:var(--red)}.shelf{background:var(--card);width:100%;box-shadow:var(--lift);border-radius:22px;grid-template-columns:1fr auto;grid-template-areas:"tabs toggles""clips clips";gap:6px 16px;padding:12px 14px 14px;display:grid}.tabs{flex-wrap:wrap;grid-area:tabs;justify-self:start;gap:6px;display:flex}.tabs button{background:var(--g-tint);white-space:nowrap;border-radius:12px;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 12px;font-size:14px;font-weight:700;transition:background-color .16s,box-shadow .16s;display:flex}.tabs button:before{content:"";background:var(--g);border-radius:3px;width:11px;height:11px;box-shadow:inset 0 -2px #1428502e}.tabs button:hover{box-shadow:inset 0 0 0 2px var(--g)}.tabs button[aria-selected=true]{background:var(--g);box-shadow:var(--lift-low)}.tabs button[aria-selected=true]:before{background:var(--card)}.tabs button:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}.toggles{grid-area:toggles;justify-self:end;gap:8px;display:flex}.switch{position:relative}.switch input{opacity:0;pointer-events:none;position:absolute}.switch span{background:var(--card);white-space:nowrap;cursor:pointer;border:2px solid #dbe6f3;border-radius:14px;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 12px;font-size:14px;font-weight:700;transition:background-color .16s,color .16s,border-color .16s;display:flex}.switch .cubes{width:22px;height:22px}.switch span:hover{border-color:#b9cde6}.switch input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.switch input:disabled+span{opacity:.45;cursor:not-allowed}.clips{flex-wrap:wrap;grid-area:clips;gap:2px 10px;padding:0 4px;display:flex}.clips button{padding-top:14px;position:relative}.clips button:before{content:"";background:var(--twine);border-radius:1px;height:2px;position:absolute;top:4px;left:-6px;right:-6px}.clips button:after{content:"";background:var(--twine);width:2px;height:16px;margin-left:-1px;position:absolute;top:4px;left:50%}.tag{background:radial-gradient(circle at 50% 6px, var(--sky-top) 2.6px, transparent 3.2px), linear-gradient(var(--g), var(--g)) top / 100% 11px no-repeat, var(--card);min-height:40px;box-shadow:var(--lift-low);white-space:nowrap;transform-origin:50% -10px;transition:background-color .16s, rotate .2s var(--ease-out);border-radius:10px;padding:15px 14px 9px;font-size:14px;font-weight:700;line-height:1.15;display:block}.clips button:hover .tag{rotate:-2.5deg}.clips button[aria-pressed=true] .tag{background:radial-gradient(circle at 50% 6px, var(--sky-top) 2.6px, transparent 3.2px), var(--g)}.dev{width:300px;font-size:13px;position:fixed;top:126px;left:24px}.dev summary{width:max-content;min-height:36px;color:var(--muted);background:#ffffffb8;border-radius:12px;align-items:center;gap:8px;padding:0 14px;font-weight:700;list-style:none;display:flex}.dev summary::-webkit-details-marker{display:none}.dev summary .cubes{width:12px;height:12px;transition:rotate .2s var(--ease-out)}.dev[open] summary .cubes{rotate:180deg}.dev-body{background:var(--card);box-shadow:var(--lift);border-radius:16px;gap:8px;margin-top:8px;padding:12px;display:grid}.dev-body .switch span{min-height:40px;font-size:13px}.dev-body p{color:var(--muted);margin:0;line-height:1.4}.dev-body .hint:empty{display:none}#concept{background:var(--card);width:300px;box-shadow:var(--lift);border-radius:16px;margin:0;padding:8px 8px 10px;position:fixed;top:176px;left:24px}.dev[open]~#concept{top:420px}#concept[hidden]{display:none}#concept img{border-radius:10px;width:100%;display:block}#concept figcaption{color:var(--muted);text-align:center;margin-top:8px;font-size:13px}body.shot .title,body.shot .hang,body.shot .turn,body.shot .rail,body.shot .dev,body.shot #concept{display:none}body.shot:before{background:linear-gradient(#89d0fd,#d1eafd)}body.shot .stage{height:auto;position:fixed;top:0;bottom:0;left:0;right:0}@media (max-width:820px),(max-height:600px){.stage{height:58svh;min-height:380px;position:relative;top:auto;bottom:auto;left:auto;right:auto}#stage{touch-action:pan-y}.title{width:auto;top:14px;left:14px}.title .label-head{padding:7px 14px 6px;font-size:19px}.title .label-body{padding:5px 14px 8px;font-size:12px}.turn{width:48px;height:48px;margin-top:-24px;position:absolute;top:52%}.turn.prev{left:10px}.turn.next{right:10px}.hang{pointer-events:auto;width:auto;min-width:0;margin:-18px 14px 0;position:relative;top:auto;left:auto}.hang .cord,.hang .label:before{display:none}.hang .label-head{text-align:left;padding:9px 16px 8px;font-size:19px}.hang .label-body{text-align:left;padding:7px 16px 10px;font-size:13px}.rail{justify-items:stretch;gap:10px;width:auto;margin:12px 0 0;position:static;transform:none}#people{justify-content:flex-start;padding:8px 14px 6px}.face{width:58px;height:58px}.shelf{grid-template-columns:1fr;grid-template-areas:"tabs""clips""toggles";gap:8px;width:auto;margin:0 14px;padding:12px}.tabs{grid-template-columns:1fr 1fr;justify-self:stretch;display:grid}.tabs button{justify-content:center;min-height:44px;padding:0 10px}.clips{scroll-snap-type:x proximity;scrollbar-width:none;flex-wrap:nowrap;margin:0 -12px;padding:0 18px 8px;scroll-padding-inline:18px;overflow-x:auto;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),#0000)}.clips button{scroll-snap-align:start;flex:none}.tag{min-height:44px;padding-top:17px}.toggles{justify-self:stretch}.toggles .switch{flex:1}.toggles .switch span{white-space:normal;justify-content:center;line-height:1.15}.dev{width:auto;margin:14px 14px 24px;position:static}#concept,.dev[open]~#concept{width:auto;margin:-12px 14px 28px;position:static}}@media (prefers-reduced-motion:reduce){.face,.turn,.tag,.dev summary .cubes{transition-property:background-color,color,border-color,outline-color,box-shadow}.face:hover,.face[aria-pressed=true],.turn:active{transform:none}.clips button:hover .tag{rotate:none}}</style>
+    <script type="module" crossorigin src="./assets/people-iBaA-rTf.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/people-Cy_Vyviy.css">
   </head>
   <body>
-    <div class="app">
-      <div class="left">
-        <div class="tag brand">
-          <b>Персонажи</b>
-          <span>Новогодний корпоратив<br />Готово: <span id="count"></span></span>
-        </div>
-        <nav id="people" aria-label="Состав"></nav>
-      </div>
+    <div class="stage">
+      <canvas id="stage" role="img" aria-label="Хоровод персонажей вокруг ёлки; впереди выбранный персонаж танцует"></canvas>
+      <header class="title label">
+        <h1 class="label-head">Персонажи</h1>
+        <p class="label-body">Новогодний корпоратив</p>
+      </header>
+      <button class="turn prev" id="prev" aria-label="Повернуть хоровод: предыдущий персонаж">
+        <!-- стрелка ступеньками из пяти кубиков -->
+        <svg class="cubes" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+          <rect x="10.3" y="0.6" width="5.4" height="5.4" />
+          <rect x="6.9" y="4" width="5.4" height="5.4" />
+          <rect x="3.5" y="7.3" width="5.4" height="5.4" />
+          <rect x="6.9" y="10.6" width="5.4" height="5.4" />
+          <rect x="10.3" y="14" width="5.4" height="5.4" />
+        </svg>
+      </button>
+      <button class="turn next" id="next" aria-label="Повернуть хоровод: следующий персонаж">
+        <svg class="cubes" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+          <rect x="4.3" y="0.6" width="5.4" height="5.4" />
+          <rect x="7.7" y="4" width="5.4" height="5.4" />
+          <rect x="11.1" y="7.3" width="5.4" height="5.4" />
+          <rect x="7.7" y="10.6" width="5.4" height="5.4" />
+          <rect x="4.3" y="14" width="5.4" height="5.4" />
+        </svg>
+      </button>
+    </div>
 
-      <main class="stage">
-        <canvas id="stage"></canvas>
-        <div class="tag caption" id="caption">
-          <b id="clip-title"></b>
-          <span id="clip-about"></span>
+    <div class="hang" id="caption" data-group="base">
+      <div class="swing" id="swing">
+        <span class="cord" aria-hidden="true"></span>
+        <div class="label">
+          <h2 class="label-head" id="clip-title"></h2>
+          <p class="label-body" id="clip-about"></p>
         </div>
-        <div class="dock">
-          <button class="round back" id="prev" aria-label="Предыдущий персонаж"><i></i></button>
-          <div class="tag who" id="who"></div>
-          <button class="round" id="next" aria-label="Следующий персонаж"><i></i></button>
-          <label class="switch"><input id="spin" type="checkbox" /><span>Крутить</span></label>
-          <label class="switch"><input id="costume" type="checkbox" /><span>Костюм</span></label>
-          <label class="switch"><input id="newstyle" type="checkbox" /><span>Новая модель</span></label>
-          <label class="switch"><input id="show-concept" type="checkbox" /><span>Концепт</span></label>
-        </div>
-      </main>
-
-      <div class="right">
-        <aside class="tag panel">
-          <div class="tabs" id="tabs"></div>
-          <div class="clips" id="clips"></div>
-          <p class="keys">← → персонаж · ↑ ↓ анимация · пробел — крутить · C — костюм · N — новая модель</p>
-        </aside>
-        <figure class="tag" id="concept" hidden>
-          <img id="sheet" alt="Концепт персонажа: четыре вида" />
-          <figcaption>Концепт, по которому собрана модель</figcaption>
-        </figure>
       </div>
     </div>
+
+    <section class="rail" aria-label="Кто впереди и что танцует">
+      <nav id="people" aria-label="Персонажи хоровода"></nav>
+      <div class="shelf">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Группы танцев"></div>
+        <div class="toggles">
+          <label class="switch"
+            ><input id="costume" type="checkbox" /><span
+              ><!-- колпак Деда Мороза из кубиков: красный колпак, белая опушка, помпон -->
+              <svg class="cubes" viewBox="0 0 22 22" aria-hidden="true">
+                <rect x="4" y="10" width="11" height="5" fill="#e5413b" />
+                <rect x="6" y="6" width="8" height="5" fill="#e5413b" />
+                <rect x="10" y="3" width="6" height="4" fill="#e5413b" />
+                <rect x="2" y="14.5" width="16" height="5" fill="#fff" stroke="#9fb3cc" stroke-width="1" />
+                <rect x="15.5" y="1" width="5" height="5" fill="#fff" stroke="#9fb3cc" stroke-width="1" /></svg
+              >Дед Мороз и Снегурочка</span
+            ></label
+          >
+          <label class="switch"
+            ><input id="spin" type="checkbox" /><span
+              ><!-- фигурка из кубиков на поворотной подставке, по бокам — кубики-стрелки хода -->
+              <svg class="cubes" viewBox="0 0 22 22" aria-hidden="true" fill="currentColor">
+                <rect x="7.5" y="1" width="7" height="6" />
+                <rect x="8" y="7.8" width="6" height="6.2" />
+                <rect x="2.5" y="15.5" width="17" height="4.5" />
+                <rect x="0" y="12" width="3.4" height="3.4" opacity="0.55" />
+                <rect x="18.6" y="12" width="3.4" height="3.4" opacity="0.55" /></svg
+              >Крутить</span
+            ></label
+          >
+        </div>
+        <div class="clips" id="clips" role="tabpanel" aria-label="Танцы"></div>
+      </div>
+    </section>
+
+    <details class="dev" id="dev">
+      <summary>
+        Для разработки
+        <svg class="cubes" viewBox="0 0 12 12" aria-hidden="true" fill="currentColor">
+          <rect x="0.5" y="3" width="3.4" height="3.4" />
+          <rect x="4.3" y="6" width="3.4" height="3.4" />
+          <rect x="8.1" y="3" width="3.4" height="3.4" />
+        </svg>
+      </summary>
+      <div class="dev-body">
+        <label class="switch"><input id="newstyle" type="checkbox" /><span>Новая модель</span></label>
+        <label class="switch"><input id="show-concept" type="checkbox" /><span>Концепт</span></label>
+        <p class="hint" id="dev-hint"></p>
+        <p>Готово: <b id="count"></b></p>
+        <p>← → персонаж · ↑ ↓ танец · пробел — крутить · C — костюм · N — новая модель</p>
+      </div>
+    </details>
+    <figure id="concept" hidden>
+      <figcaption>Концепт, по которому собран кубический персонаж</figcaption>
+    </figure>
+
+    <p class="sr-only" id="live" aria-live="polite"></p>
+
     <script>
       // страница, открытая с диска (file://), не может запустить свой скрипт-модуль: объясняем, а не молчим
       setTimeout(function () {
